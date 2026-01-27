@@ -1,0 +1,34 @@
+# .gitignore
+
+# Nginx logs
+logs/
+*.log
+
+# SSL certificates
+nginx/ssl/*.key
+nginx/ssl/*.crt
+!nginx/ssl/README.md
+
+# Cache
+cache/
+*.tmp
+
+# Environment variables
+.env
+.env.local
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker
+.DS_Store
+*.pid
+
+# OS files
+Thumbs.db
+
+# Development
+test-services/
